@@ -41,7 +41,7 @@
   "model": "haiku",
   "enableAutoTitleGeneration": true,
   "titleGenerationModel": "",
-  "thinkingBudget": "off",
+  "thinkingBudget": "high",
   "permissionMode": "yolo",
   "lastNonPlanPermissionMode": "yolo",
   "permissions": [],
